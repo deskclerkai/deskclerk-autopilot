@@ -40,6 +40,10 @@
 
 **DeskClerk AI Autopilot is a self-hosted, open-source WhatsApp CRM and shared inbox for teams.** It turns a company WhatsApp number into a managed customer-operation channel: every conversation has an owner, every customer has a profile, every campaign has a consent check, and AI can answer common questions with citations while handing the risky ones to a human.
 
+### How this project relates to DeskClerk AI
+
+**DeskClerk AI is our main product:** a hosted website AI customer-service platform at [deskclerkai.com](https://deskclerkai.com) — one script tag, answers grounded in the site's own pages and files, source citations, lead capture, and human handoff with full context. This repository, **DeskClerk AI Autopilot**, is our open-source, self-hosted WhatsApp AI customer-service desk, including WhatsApp CRM and SCRM capabilities (shared inbox, customer profiles, campaigns), built on the official WhatsApp Cloud API. The knowledge-base integration in this repository is designed to connect to DeskClerk AI, which provides the hosted knowledge-base service and is the recommended AI brain out of the box. Both belong to the same company and share the DeskClerk AI brand; the difference is deployment: DeskClerk AI is hosted for your website, while this WhatsApp desk is yours to self-host. This repository is not a third-party project.
+
 It is built for businesses that use **WhatsApp Cloud API** or **WhatsApp coexistence**, not for unofficial QR-code gateways. The code is Python and vanilla JavaScript, stores data in SQLite, and runs as a single Docker container or a small server process.
 
 Common searches this project answers:
@@ -467,7 +471,7 @@ Price, discount, delivery promises, contracts, legal topics, complaints and low-
 
 ### Is there a hosted version?
 
-The project is self-hosted. DeskClerk AI provides a knowledge-base service for the AI brain; the operations desk remains yours to deploy.
+This repository is self-hosted. [DeskClerk AI](https://deskclerkai.com) — our hosted website AI customer-service platform — provides the knowledge-base service used as the AI brain here; the WhatsApp operations desk remains yours to deploy.
 
 ## Roadmap
 
