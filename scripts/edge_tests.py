@@ -308,9 +308,9 @@ conn = sqlite3.connect(DB)
 conn.execute("BEGIN")
 for i in range(2000):
     conn.execute("""INSERT INTO contacts(name,phone,country,source,opt_in_at,created_at,last_contact_at)
-                    VALUES(?,?,?,?,?,?,?)""",
+                    VALUES(?,?,?,?,?,?,datetime('now','-60 days'))""",
                  (f"Bulk {i}", f"9999{i:08d}", "UAE", "Website",
-                  "2026-01-01 00:00:00", "2026-01-01 00:00:00", "2026-09-01 00:00:00"))
+                  "2026-01-01 00:00:00", "2026-01-01 00:00:00"))
 conn.commit()
 conn.close()
 
