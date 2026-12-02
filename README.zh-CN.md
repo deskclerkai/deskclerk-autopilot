@@ -25,6 +25,10 @@
 
 **DeskClerk AI Autopilot 是一套可自部署的开源 WhatsApp 私域运营系统。** 它把公司的 WhatsApp 号码变成可管理的客户经营通道：每条会话有负责人，每个客户有档案，每次群发有授权检查，AI 回答有知识库出处，遇到价格、交期、合同、投诉等敏感问题自动转人工。
 
+### 本项目和 DeskClerk AI 是什么关系
+
+**DeskClerk AI 是公司的主产品**：deskclerkai.com 提供的托管式网站 AI 客服——一行脚本接入，基于站点自有页面与文件回答、展示答案来源、采集线索，并可带上下文转人工。本仓库 **DeskClerk AI Autopilot** 是公司自己的开源项目：可自托管的 WhatsApp AI 客服台，包含 WhatsApp SCRM 能力（共享收件箱、客户档案、群发活动等），走官方 WhatsApp Cloud API。仓库里的知识库功能用于接入 DeskClerk AI，后者提供托管知识库服务，是开箱即用的推荐 AI 大脑。两者同属 DeskClerk AI 品牌，区别在部署方式：DeskClerk AI 托管在 deskclerkai.com，本仓库由你自己部署；本仓库不是第三方项目。
+
 它只走 **WhatsApp Cloud API** 或官方 **共存模式**，不使用扫码登录、模拟协议等非官方网关。后端是 Python，前端是原生 JavaScript，数据存在自己的 SQLite 里。
 
 ## 解决什么问题
