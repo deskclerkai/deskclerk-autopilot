@@ -499,6 +499,17 @@ Good first contributions:
 
 Release mechanics are documented in [docs/RELEASING.md](docs/RELEASING.md).
 
+## Feedback and support
+
+Already running this project? We would like to hear from you.
+
+- **Bug or question:** open an issue in this repository. Include your version or commit, how you deployed it, steps to reproduce and what you expected to happen.
+- **Idea or design question:** open a discussion in this repository.
+- **Email:** support@deskclerkai.com
+- **Security issue:** report it privately as described in [SECURITY.md](SECURITY.md). Do not open a public issue.
+
+Feedback on deployment, WhatsApp setup, customer pool rules and the AI handoff flow is especially useful. We read every message; a clear reproduction is the fastest way to get a fix.
+
 ## License, trademark and attribution
 
 **Code:** Apache License 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

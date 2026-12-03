@@ -14,7 +14,8 @@
 | Feature idea or design question | GitHub Issue or Discussion |
 | Security vulnerability | [SECURITY.md](SECURITY.md), privately |
 | Deployment question | GitHub Discussion |
-| Commercial hosting or brand licensing | Contact the maintainers |
+| Feedback, or any question not listed here | support@deskclerkai.com |
+| Commercial hosting or brand licensing | support@deskclerkai.com |
 
 ## What to include in a bug report
 
